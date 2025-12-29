@@ -1,16 +1,20 @@
-## Hi there 👋
+# Kinan Nasri
 
-<!--
-**KinanNasri/KinanNasri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems-oriented software engineer focused on performance, internals, and real-world engineering problems.
 
-Here are some ideas to get you started:
+I work across multiple languages and layers, with an emphasis on:
+- Performance-critical and latency-sensitive code
+- Tooling, instrumentation, and developer utilities
+- Understanding systems from the inside out
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This profile documents what I build, test, and learn — in public.
+
+## Current focus
+- Shipping small, high-signal projects
+- Writing about performance and systems thinking
+- Turning experiments into reusable tools
+
+## Tech
+C++ · Python · systems internals · performance · tooling
+
+More coming soon.
